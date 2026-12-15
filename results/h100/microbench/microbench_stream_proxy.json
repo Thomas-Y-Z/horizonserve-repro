@@ -1,0 +1,461 @@
+[
+ {
+  "mode": "alone",
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4800,
+   "ms_per_iter": 1.0432117716471354,
+   "gbps": 3087.7963224226096
+  },
+  "mem_util": 41.395833333333336
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 32,
+   "iters": 81460,
+   "ms_per_iter": 0.061379386738890256,
+   "gbps": 2212.315880210033
+  },
+  "mem_util": 37.89523809523809
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 48,
+   "iters": 94820,
+   "ms_per_iter": 0.05273597136350453,
+   "gbps": 2574.9140195789146
+  },
+  "mem_util": 43.78
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 64,
+   "iters": 89920,
+   "ms_per_iter": 0.05560860956266681,
+   "gbps": 2441.8987107917883
+  },
+  "mem_util": 43.80392156862745
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 80,
+   "iters": 90000,
+   "ms_per_iter": 0.05555714518229167,
+   "gbps": 2444.1607205418827
+  },
+  "mem_util": 42.07920792079208
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 96,
+   "iters": 92380,
+   "ms_per_iter": 0.05412785822655066,
+   "gbps": 2508.700629381126
+  },
+  "mem_util": 41.509433962264154
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 112,
+   "iters": 92420,
+   "ms_per_iter": 0.05410052697603333,
+   "gbps": 2509.968009371805
+  },
+  "mem_util": 41.35514018691589
+ },
+ {
+  "mode": "alone",
+  "think": {
+   "role": "think",
+   "sms": 0,
+   "iters": 91000,
+   "ms_per_iter": 0.05494487787603022,
+   "gbps": 2471.3967388621463
+  },
+  "mem_util": 41.0377358490566
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 32,
+   "iters": 18440,
+   "ms_per_iter": 0.27135457268505964,
+   "gbps": 500.4175557328886
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3080,
+   "ms_per_iter": 1.6253173828125,
+   "gbps": 1981.9055072344643
+  },
+  "mem_util": 41.94392523364486
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 48,
+   "iters": 19050,
+   "ms_per_iter": 0.262563796957021,
+   "gbps": 517.1718019534412
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3190,
+   "ms_per_iter": 1.570079380143025,
+   "gbps": 2051.632237668496
+  },
+  "mem_util": 43.35849056603774
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 64,
+   "iters": 18840,
+   "ms_per_iter": 0.26546205816248675,
+   "gbps": 511.5254245368801
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3150,
+   "ms_per_iter": 1.5874942646329364,
+   "gbps": 2029.125738444679
+  },
+  "mem_util": 43.443396226415096
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 80,
+   "iters": 18870,
+   "ms_per_iter": 0.26512429824125594,
+   "gbps": 512.1770916539465
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3160,
+   "ms_per_iter": 1.5846642602848102,
+   "gbps": 2032.749493208771
+  },
+  "mem_util": 43.149532710280376
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 96,
+   "iters": 18940,
+   "ms_per_iter": 0.26393694933012146,
+   "gbps": 514.4811756923004
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3160,
+   "ms_per_iter": 1.582723651354826,
+   "gbps": 2035.2418877689747
+  },
+  "mem_util": 42.35849056603774
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 112,
+   "iters": 18860,
+   "ms_per_iter": 0.26514567661386534,
+   "gbps": 512.1357954395515
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3150,
+   "ms_per_iter": 1.5883339533730159,
+   "gbps": 2028.0530206883413
+  },
+  "mem_util": 42.666666666666664
+ },
+ {
+  "mode": "proc",
+  "think": {
+   "role": "think",
+   "sms": 0,
+   "iters": 18940,
+   "ms_per_iter": 0.2640762925273891,
+   "gbps": 514.2097031899076
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 3160,
+   "ms_per_iter": 1.5827772695806963,
+   "gbps": 2035.1729418336643
+  },
+  "mem_util": 43.18867924528302
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 32,
+   "iters": 4630,
+   "ms_per_iter": 1.0809628315672246,
+   "gbps": 125.62003802029454
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0815519328766199,
+   "gbps": 2978.3363831937854
+  },
+  "mem_util": 43.980582524271846
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 48,
+   "iters": 4630,
+   "ms_per_iter": 1.082105388600162,
+   "gbps": 125.48740023895644
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0820888313309935,
+   "gbps": 2976.8586263272123
+  },
+  "mem_util": 43.35849056603774
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 64,
+   "iters": 4630,
+   "ms_per_iter": 1.080671972023488,
+   "gbps": 125.6538482678892
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0828770757237554,
+   "gbps": 2974.6917209850903
+  },
+  "mem_util": 43.41509433962264
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 80,
+   "iters": 4620,
+   "ms_per_iter": 1.0825084339488635,
+   "gbps": 125.44067809675337
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0826784868777057,
+   "gbps": 2975.237349815241
+  },
+  "mem_util": 43.819047619047616
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 96,
+   "iters": 4630,
+   "ms_per_iter": 1.0820736450458963,
+   "gbps": 125.49108151898517
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0821031739335853,
+   "gbps": 2976.819169922982
+  },
+  "mem_util": 43.64150943396226
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 112,
+   "iters": 4630,
+   "ms_per_iter": 1.0820118453023757,
+   "gbps": 125.49824901598222
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0820068886676566,
+   "gbps": 2977.0840701083694
+  },
+  "mem_util": 43.50476190476191
+ },
+ {
+  "mode": "mps",
+  "think": {
+   "role": "think",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0823308771306819,
+   "gbps": 125.46125669073423
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0823646974770023,
+   "gbps": 2976.099903765056
+  },
+  "mem_util": 44.15094339622642
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 32,
+   "iters": 4630,
+   "ms_per_iter": 1.0811852473677106,
+   "gbps": 125.59419612004535
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0811416922583694,
+   "gbps": 2979.4665167997214
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 48,
+   "iters": 4630,
+   "ms_per_iter": 1.08181368537392,
+   "gbps": 125.52123700770626
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0820267152065335,
+   "gbps": 2977.0295194468868
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 64,
+   "iters": 4630,
+   "ms_per_iter": 1.0807565511946544,
+   "gbps": 125.64401469498272
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0829597241950757,
+   "gbps": 2974.4647007941303
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 80,
+   "iters": 4620,
+   "ms_per_iter": 1.0826168704342531,
+   "gbps": 125.42811377540463
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4620,
+   "ms_per_iter": 1.0825454249526516,
+   "gbps": 2975.6030534616043
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 96,
+   "iters": 4630,
+   "ms_per_iter": 1.0820254496827755,
+   "gbps": 125.4966711178657
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.082020387587743,
+   "gbps": 2977.046929015268
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 112,
+   "iters": 4630,
+   "ms_per_iter": 1.0817727667724082,
+   "gbps": 125.52598491192067
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0818123143898488,
+   "gbps": 2977.619527114366
+  }
+ },
+ {
+  "mode": "thread",
+  "think": {
+   "role": "think",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.0802126923596111,
+   "gbps": 125.70727316986039
+  },
+  "down": {
+   "role": "down",
+   "sms": 0,
+   "iters": 4630,
+   "ms_per_iter": 1.082110239774568,
+   "gbps": 2976.7997322260494
+  }
+ }
+]

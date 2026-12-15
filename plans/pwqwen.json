@@ -1,0 +1,351 @@
+{
+ "name": "pwqwen",
+ "results": "/path/to/horizonserve/v2/results_pw",
+ "gpus": {
+  "0": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "max_model_len": 4096,
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "mps",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "1": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "max_model_len": 4096,
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "mps",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.6,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "2": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "max_model_len": 4096,
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "mps",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "3": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "max_model_len": 4096,
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "mps",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.8,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "4": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "max_model_len": 4096,
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "mps",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.2,
+     "ratio": 0.6,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  }
+ }
+}

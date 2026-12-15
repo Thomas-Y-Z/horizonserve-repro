@@ -1,0 +1,245 @@
+{
+ "name": "sens",
+ "results": "/path/to/horizonserve/v2/results_h100",
+ "gpus": {
+  "0": {
+   "model": "qwen",
+   "mps": false,
+   "points": [
+    {
+     "policy": "native",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    },
+    {
+     "policy": "edf",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    }
+   ]
+  },
+  "1": {
+   "model": "qwen",
+   "mps": true,
+   "points": [
+    {
+     "policy": "mps",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    },
+    {
+     "policy": "edf_mps",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    }
+   ],
+   "mps_compat": true
+  },
+  "2": {
+   "model": "qwen",
+   "mps": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    },
+    {
+     "policy": "horizon_work",
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3
+    }
+   ],
+   "mps_compat": true
+  },
+  "3": {
+   "model": "qwen",
+   "mps": true,
+   "points": [
+    {
+     "policy": "temporal_only",
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 300,
+     "mm": 0.3
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 300,
+     "mm": 0.3
+    },
+    {
+     "policy": "fixed_sm",
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 300,
+     "mm": 0.3
+    },
+    {
+     "policy": "horizon",
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 300,
+     "mm": 0.3
+    },
+    {
+     "policy": "mps",
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 300,
+     "mm": 0.3
+    }
+   ],
+   "mps_compat": true
+  },
+  "4": {
+   "model": "bagel",
+   "mps": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap4",
+     "params": {
+      "long_cap": 4
+     }
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap4",
+     "params": {
+      "long_cap": 4
+     }
+    }
+   ],
+   "mps_compat": true
+  },
+  "5": {
+   "model": "bagel",
+   "mps": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    }
+   ],
+   "mps_compat": true
+  },
+  "6": {
+   "model": "bagel",
+   "mps": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.5,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap4",
+     "params": {
+      "long_cap": 4
+     }
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.5,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    }
+   ],
+   "mps_compat": true
+  },
+  "7": {
+   "model": "bagel",
+   "mps": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.65,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap4",
+     "params": {
+      "long_cap": 4
+     }
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.65,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    }
+   ],
+   "mps_compat": true
+  }
+ }
+}

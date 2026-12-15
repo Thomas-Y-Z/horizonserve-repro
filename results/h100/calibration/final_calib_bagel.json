@@ -1,0 +1,33 @@
+{
+ "slo": {
+  "text": 0.21,
+  "image": 6.5
+ },
+ "est": {
+  "text": 0.03,
+  "image": 1.7
+ },
+ "slack_guard": 0.1,
+ "slack_guard_frac": 0.3,
+ "long_cap": 2,
+ "work_budget": 50.0,
+ "work_default": 25.0,
+ "max_tokens": 128,
+ "image_sizes": [
+  512
+ ],
+ "image_steps": 25,
+ "b_high": 55.0,
+ "b_low": 45.0,
+ "fixed_sm": 64,
+ "min_sm": 32,
+ "iso": {
+  "text_p95": 0.042,
+  "text_p50": 0.029,
+  "image_p95": 2.18,
+  "image_p50": 1.69,
+  "thinker_tpot_ms": 10.6
+ },
+ "slo_rule": "text = 5x isolated p95 TTFT; long = 3x isolated p95 first-response",
+ "cap_search": "r=1.6: cap2 image p50 11.2s vs MPS 17.1s; r=1.0 (90s): cap1 3.06s, cap3 2.81s, all 100% SLO -> 2"
+}

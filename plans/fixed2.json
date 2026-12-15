@@ -1,0 +1,422 @@
+{
+ "name": "fixed2",
+ "results": "/path/to/horizonserve/v2/results_h100",
+ "gpus": {
+  "0": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "1": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 0.9,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "2": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "3": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.1,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0.3,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "4": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "5": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.3,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "6": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  },
+  "7": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 32
+     },
+     "tag": "fx32"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "horizon",
+     "tag": "rep"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 64
+     },
+     "tag": "fx64"
+    },
+    {
+     "rate": 1.6,
+     "ratio": 0.35,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "policy": "fixed_sm",
+     "params": {
+      "fixed_sm": 48
+     },
+     "tag": "fx48"
+    }
+   ]
+  }
+ }
+}

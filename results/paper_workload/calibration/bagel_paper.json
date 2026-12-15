@@ -1,0 +1,81 @@
+{
+ "slo": {
+  "image:i": 14.954,
+  "image:t": 11.124,
+  "text:i": 1.133,
+  "text:t": 0.263,
+  "image": 14.927,
+  "text": 1.106
+ },
+ "est": {
+  "image:i": 2.942,
+  "image:t": 1.669,
+  "text:i": 0.203,
+  "text:t": 0.04,
+  "image": 2.244,
+  "text": 0.053
+ },
+ "slack_guard": 0.1,
+ "slack_guard_frac": 0.3,
+ "long_cap": 2,
+ "work_budget": 50.0,
+ "work_default": 25.0,
+ "max_tokens": 128,
+ "image_sizes": [
+  512
+ ],
+ "image_steps": 25,
+ "b_high": 55.0,
+ "b_low": 45.0,
+ "fixed_sm": 64,
+ "min_sm": 32,
+ "iso": {
+  "text_p95": 0.042,
+  "text_p50": 0.029,
+  "image_p95": 2.18,
+  "image_p50": 1.69,
+  "thinker_tpot_ms": 10.6
+ },
+ "slo_rule": "every input:output class = 5x isolated p95",
+ "cap_search": "r=1.6: cap2 image p50 11.2s vs MPS 17.1s; r=1.0 (90s): cap1 3.06s, cap3 2.81s, all 100% SLO -> 2",
+ "iso_paper": {
+  "image:i": {
+   "n": 20,
+   "p50": 2.9421,
+   "p95": 2.9909,
+   "max": 3.2471
+  },
+  "image:t": {
+   "n": 20,
+   "p50": 1.6691,
+   "p95": 2.2248,
+   "max": 2.2439
+  },
+  "text:i": {
+   "n": 20,
+   "p50": 0.2031,
+   "p95": 0.2267,
+   "max": 0.227
+  },
+  "text:t": {
+   "n": 20,
+   "p50": 0.0398,
+   "p95": 0.0526,
+   "max": 0.053
+  },
+  "image": {
+   "n": 40,
+   "p50": 2.2439,
+   "p95": 2.9854,
+   "max": 3.2471
+  },
+  "text": {
+   "n": 40,
+   "p50": 0.053,
+   "p95": 0.2212,
+   "max": 0.227
+  }
+ },
+ "calib_errors": 0,
+ "workload": "paper"
+}

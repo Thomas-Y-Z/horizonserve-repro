@@ -1,0 +1,195 @@
+{
+ "name": "pwbagel4",
+ "results": "/path/to/horizonserve/v2/results_pw",
+ "gpus": {
+  "0": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "edf_mps",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 3,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "1": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "fixed_sm",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "tag": "fx32",
+     "params": {
+      "fixed_sm": 32
+     }
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 1,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "tag": "post"
+    }
+   ]
+  },
+  "2": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "temporal_only",
+     "rate": 1.4,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    },
+    {
+     "policy": "horizon",
+     "rate": 1.4,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "tag": "post"
+    }
+   ]
+  },
+  "3": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "fixed_sm",
+     "rate": 1.4,
+     "ratio": 0.3,
+     "seed": 2,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper",
+     "tag": "fx32",
+     "params": {
+      "fixed_sm": 32
+     }
+    }
+   ]
+  },
+  "4": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "mps",
+     "rate": 1.4,
+     "ratio": 0.3,
+     "seed": 3,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "5": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "edf_mps",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 3,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "6": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "spatial_only",
+     "rate": 1.2,
+     "ratio": 0.3,
+     "seed": 3,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  },
+  "7": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "cfg": {
+    "mm_cache_gb": 0
+   },
+   "points": [
+    {
+     "policy": "edf_mps",
+     "rate": 1.4,
+     "ratio": 0.3,
+     "seed": 3,
+     "duration": 600,
+     "mm": 0,
+     "wl": "paper"
+    }
+   ]
+  }
+ }
+}

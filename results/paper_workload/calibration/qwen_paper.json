@@ -1,0 +1,109 @@
+{
+ "slo": {
+  "audio:v": 47.169,
+  "text:v": 1.206,
+  "audio:a": 37.648,
+  "audio:t": 41.942,
+  "text:i": 0.43,
+  "text:t": 0.295,
+  "text:a": 0.912,
+  "audio:i": 40.105,
+  "audio": 43.153,
+  "text": 1.187
+ },
+ "est": {
+  "audio:v": 7.892,
+  "text:v": 0.231,
+  "audio:a": 7.046,
+  "audio:t": 7.763,
+  "text:i": 0.043,
+  "text:t": 0.041,
+  "text:a": 0.153,
+  "audio:i": 7.432,
+  "audio": 7.624,
+  "text": 0.09
+ },
+ "slack_guard": 0.1,
+ "slack_guard_frac": 0.3,
+ "long_cap": 16,
+ "work_budget": 1600.0,
+ "work_default": 100.0,
+ "max_tokens": 128,
+ "b_high": 45.0,
+ "b_low": 35.0,
+ "fixed_sm": 64,
+ "min_sm": 32,
+ "iso": {
+  "text_p95": 0.05,
+  "text_p50": 0.04,
+  "audio_p95": 8.85,
+  "audio_p50": 8.44,
+  "thinker_tpot_ms": 12.1
+ },
+ "slo_rule": "every input:output class = 5x isolated p95",
+ "cap_search": "r=1.0/35% audio, MPS: cap2 p50 29.9s, cap4 29.8s, cap8 21.2s, cap16 18.3s (MPS no-cap 23.0s) -> 16",
+ "iso_paper": {
+  "audio:v": {
+   "n": 20,
+   "p50": 7.8915,
+   "p95": 9.4337,
+   "max": 11.423
+  },
+  "text:v": {
+   "n": 20,
+   "p50": 0.2311,
+   "p95": 0.2413,
+   "max": 0.2467
+  },
+  "audio:a": {
+   "n": 20,
+   "p50": 7.0465,
+   "p95": 7.5295,
+   "max": 8.3671
+  },
+  "audio:t": {
+   "n": 20,
+   "p50": 7.7632,
+   "p95": 8.3885,
+   "max": 8.3906
+  },
+  "text:i": {
+   "n": 20,
+   "p50": 0.0434,
+   "p95": 0.086,
+   "max": 0.0898
+  },
+  "text:t": {
+   "n": 20,
+   "p50": 0.0411,
+   "p95": 0.059,
+   "max": 0.0607
+  },
+  "text:a": {
+   "n": 20,
+   "p50": 0.1525,
+   "p95": 0.1824,
+   "max": 0.1866
+  },
+  "audio:i": {
+   "n": 20,
+   "p50": 7.4319,
+   "p95": 8.021,
+   "max": 8.0234
+  },
+  "audio": {
+   "n": 80,
+   "p50": 7.6242,
+   "p95": 8.6306,
+   "max": 11.423
+  },
+  "text": {
+   "n": 80,
+   "p50": 0.0898,
+   "p95": 0.2374,
+   "max": 0.2467
+  }
+ },
+ "calib_errors": 0,
+ "workload": "paper"
+}

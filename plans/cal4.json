@@ -1,0 +1,52 @@
+{
+ "name": "cal4",
+ "results": "/path/to/horizonserve/v2/results_cal",
+ "gpus": {
+  "4": {
+   "model": "bagel",
+   "mps": false,
+   "points": [
+    {
+     "policy": "native",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 12,
+     "duration": 90,
+     "mm": 0.3,
+     "tag": "mm"
+    }
+   ]
+  },
+  "5": {
+   "model": "bagel",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 12,
+     "duration": 90,
+     "mm": 0.3,
+     "tag": "mm"
+    }
+   ]
+  },
+  "1": {
+   "model": "qwen",
+   "mps": false,
+   "points": [
+    {
+     "policy": "native",
+     "rate": 0.5,
+     "ratio": 0.35,
+     "seed": 12,
+     "duration": 90,
+     "mm": 0.3,
+     "tag": "mm"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "traces/qwen/r1.6_p0.3_s1_d300_mm0_wlpaper.jsonl": "bf993e0c914be74e333395c067e861381c44a7d06fcc7fea34f16a9e6e9d5d6a",
+ "traces/qwen/r2.0_p0.3_s1_d300_mm0_wlpaper.jsonl": "22f3afa079763a140e6791fe16200c462bfd8998f23676dbc91ebb5ae00dd268",
+ "traces/qwen/r2.4_p0.3_s1_d300_mm0_wlpaper.jsonl": "b348e0fc73675b0fe8b89b9696af53b14f4285f001e9c8bbc5cfe779330a6cc2"
+}

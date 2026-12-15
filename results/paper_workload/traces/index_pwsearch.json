@@ -1,0 +1,8 @@
+{
+ "traces/qwen/r0.7_p0.3_s1_d300_mm0_wlpaper.jsonl": "109f98e38c11a8a299186bcd9232f42bc3f521fb958760788069da6521822587",
+ "traces/qwen/r1.0_p0.3_s1_d300_mm0_wlpaper.jsonl": "0bf38960cb3f92e864f4e15b96c9a97e46e760024c8e8dbd8bf36b544f19f6c9",
+ "traces/qwen/r1.3_p0.3_s1_d300_mm0_wlpaper.jsonl": "078846a25c72973198b1b7eab83151bf5143baffa6b3b0c45dedb36bf3b335a9",
+ "traces/bagel/r0.9_p0.3_s1_d300_mm0_wlpaper.jsonl": "8d92b1dd1708879d1b0e31551c4b85af947222e1e390c3fd1fb8ac999ee0679f",
+ "traces/bagel/r1.2_p0.3_s1_d300_mm0_wlpaper.jsonl": "8f6d7fa301b0f963c8b92edf1641605549321f69615ac7a84a4a72ffe5ee95ad",
+ "traces/bagel/r1.5_p0.3_s1_d300_mm0_wlpaper.jsonl": "18222f3d44d6ca20394fe79bfdd2b59a2e00ca26c0b39560caa8a3f8e8e20646"
+}

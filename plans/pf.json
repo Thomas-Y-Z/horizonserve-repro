@@ -1,0 +1,65 @@
+{
+ "name": "pf",
+ "results": "/path/to/horizonserve/v2/results_pf",
+ "gpus": {
+  "1": {
+   "model": "qwen",
+   "mps": false,
+   "points": [
+    {
+     "policy": "horizon",
+     "rate": 1.0,
+     "ratio": 0.4,
+     "seed": 900,
+     "duration": 60,
+     "mm": 0.0
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.0,
+     "ratio": 0.4,
+     "seed": 900,
+     "duration": 60,
+     "mm": 0.0
+    },
+    {
+     "policy": "native",
+     "rate": 1.0,
+     "ratio": 0.4,
+     "seed": 900,
+     "duration": 60,
+     "mm": 0.3
+    }
+   ]
+  },
+  "2": {
+   "model": "qwen",
+   "mps": true,
+   "points": [
+    {
+     "policy": "mps",
+     "rate": 1.0,
+     "ratio": 0.4,
+     "seed": 900,
+     "duration": 60,
+     "mm": 0.0
+    }
+   ]
+  },
+  "3": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "policy": "horizon_mps",
+     "rate": 1.0,
+     "ratio": 0.4,
+     "seed": 900,
+     "duration": 60,
+     "mm": 0.0
+    }
+   ]
+  }
+ }
+}

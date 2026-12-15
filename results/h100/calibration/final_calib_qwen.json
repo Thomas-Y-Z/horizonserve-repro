@@ -1,0 +1,29 @@
+{
+ "slo": {
+  "text": 0.25,
+  "audio": 26.5
+ },
+ "est": {
+  "text": 0.04,
+  "audio": 8.4
+ },
+ "slack_guard": 0.1,
+ "slack_guard_frac": 0.3,
+ "long_cap": 16,
+ "work_budget": 1600.0,
+ "work_default": 100.0,
+ "max_tokens": 128,
+ "b_high": 45.0,
+ "b_low": 35.0,
+ "fixed_sm": 64,
+ "min_sm": 32,
+ "iso": {
+  "text_p95": 0.05,
+  "text_p50": 0.04,
+  "audio_p95": 8.85,
+  "audio_p50": 8.44,
+  "thinker_tpot_ms": 12.1
+ },
+ "slo_rule": "text = 5x isolated p95 TTFT; long = 3x isolated p95 first-response",
+ "cap_search": "r=1.0/35% audio, MPS: cap2 p50 29.9s, cap4 29.8s, cap8 21.2s, cap16 18.3s (MPS no-cap 23.0s) -> 16"
+}

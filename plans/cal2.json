@@ -1,0 +1,78 @@
+{
+ "name": "cal2",
+ "results": "/path/to/horizonserve/v2/results_cal",
+ "gpus": {
+  "0": {
+   "model": "qwen",
+   "mps": true,
+   "mps_compat": true,
+   "points": [
+    {
+     "policy": "horizon_mps",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.0,
+     "tag": "cap2",
+     "params": {
+      "long_cap": 2
+     }
+    },
+    {
+     "policy": "horizon_mps",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    },
+    {
+     "policy": "horizon_mps",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.0,
+     "tag": "cap16",
+     "params": {
+      "long_cap": 16
+     }
+    },
+    {
+     "policy": "temporal_only",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.0,
+     "tag": "cap8",
+     "params": {
+      "long_cap": 8
+     }
+    },
+    {
+     "policy": "spatial_only",
+     "rate": 1.0,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.0
+    },
+    {
+     "policy": "native",
+     "rate": 0.6,
+     "ratio": 0.35,
+     "seed": 11,
+     "duration": 120,
+     "mm": 0.3,
+     "tag": "mmtest"
+    }
+   ]
+  }
+ }
+}

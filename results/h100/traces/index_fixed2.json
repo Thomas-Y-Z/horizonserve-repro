@@ -1,0 +1,10 @@
+{
+ "traces/qwen/r0.9_p0.35_s1_d600_mm0.3.jsonl": "16c2f2991fc71b9052ff90169131185cf018909282ae9e671b8a1e86a318bd42",
+ "traces/qwen/r0.9_p0.35_s2_d600_mm0.3.jsonl": "f090928374dc76438a668a87af3ca08d54198e7509756933b600a66c64195618",
+ "traces/qwen/r1.1_p0.35_s1_d600_mm0.3.jsonl": "c6760ea3344fe59e39c7be2d286a4d9aa27baa7189bf67785f406c00c229dbff",
+ "traces/qwen/r1.1_p0.35_s2_d600_mm0.3.jsonl": "68d5e56735e1dc4d9b5aad23c45ae71e8ddd3a6f4a392f1190b2299bc356404b",
+ "traces/bagel/r1.3_p0.35_s1_d600_mm0.jsonl": "f6646e24b828b62ca57caf9f52ef93792293857d9b8ede46d5f5285939167473",
+ "traces/bagel/r1.3_p0.35_s2_d600_mm0.jsonl": "abe429c27ebb3bf3b75a972ce87d6bd3d3b4537ffc4f24089ff6ecd19cd3558d",
+ "traces/bagel/r1.6_p0.35_s1_d600_mm0.jsonl": "ef28e241e0eeca7c9156f594c724f104f4acbce725f724a2f79ffdb208789d93",
+ "traces/bagel/r1.6_p0.35_s2_d600_mm0.jsonl": "baa0dd014f936e51324c4cc04cab2761cd29e046aa9456ade5ef9fa1c9113f2d"
+}
